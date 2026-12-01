@@ -1,3 +1,10 @@
+//
+//  ContentView.swift
+//  week11
+//
+//  Created by Amina Magomedova on 19.11.2026.
+//
+
 import SwiftUI
 
 // home screen
@@ -40,7 +47,7 @@ struct ContentView: View {
                 .buttonStyle(.bordered)
                 .controlSize(.large)
                 .padding(.top, 12)
-
+                
                 Spacer()
             }
             .padding(.horizontal)

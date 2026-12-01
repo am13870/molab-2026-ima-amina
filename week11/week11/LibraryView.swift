@@ -1,3 +1,10 @@
+//
+//  LibraryView.swift
+//  week11
+//
+//  Created by Amina Magomedova on 19.11.2026.
+//
+
 import SwiftUI
 
 // every saved sample filtered by category

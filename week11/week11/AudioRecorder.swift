@@ -1,3 +1,10 @@
+//
+//  AudioRecorder.swift
+//  week11
+//
+//  Created by Amina Magomedova on 19.11.2026.
+//
+
 import Foundation
 import SwiftUI
 import AVFoundation
@@ -41,8 +48,8 @@ class AudioRecorder: NSObject {
         // recording settings
         let settings = [
             AVFormatIDKey: Int(kAudioFormatMPEG4AAC),
-            AVSampleRateKey: 44100,        // CD quality - the voice note sample used 12000
-            AVNumberOfChannelsKey: 1,      // mono is plenty for a sample
+            AVSampleRateKey: 44100,
+            AVNumberOfChannelsKey: 1,
             AVEncoderAudioQualityKey: AVAudioQuality.high.rawValue
         ]
 

@@ -1,3 +1,10 @@
+//
+//  Helper.swift
+//  week11
+//
+//  Created by Amina Magomedova on 19.11.2026.
+//
+
 import Foundation
 
 // four kinds of city sounds
@@ -12,24 +19,24 @@ func categoryIcon(_ category: String) -> String {
         return "tram.fill"
     case "Buildings":
         return "building.2.fill"
-    default:                       // Machines
+    default:
         return "gearshape.2.fill"
     }
 }
 
-// checking file creation time for sorting
+// checking file creation time
 func getFileDate(for file: URL) -> Date {
     let attributes = try! FileManager.default.attributesOfItem(atPath: file.path)
     return attributes[.creationDate] as! Date
 }
 
-// category from the file name: "Transit_Q train" → "Transit"
+// category from the file name
 func sampleCategory(_ url: URL) -> String {
     let fileName = url.deletingPathExtension().lastPathComponent
     return String(fileName.split(separator: "_", maxSplits: 1)[0])
 }
 
-// name after the category: "Transit_Q train" → "Q train"
+// name after the category
 func displayName(_ url: URL) -> String {
     let fileName = url.deletingPathExtension().lastPathComponent
     return String(fileName.split(separator: "_", maxSplits: 1)[1])
@@ -42,7 +49,7 @@ func timeName() -> String {
     return formatter.string(from: Date())
 }
 
-// formatting seconds into clock text, e.g. 75 → "1:15"
+// formatting seconds into clock text
 func timeText(_ seconds: Int) -> String {
     return Duration.seconds(seconds).formatted(.time(pattern: .minuteSecond))
 }
