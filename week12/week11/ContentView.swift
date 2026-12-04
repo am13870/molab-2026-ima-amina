@@ -12,7 +12,7 @@ struct ContentView: View {
     // size of the background png in pixels
     let backgroundWidth: CGFloat = 1206
     let backgroundHeight: CGFloat = 2622
-    let buttonWidth: CGFloat = 1206
+    let buttonWidth: CGFloat = 210
 
     var body: some View {
         NavigationStack {
